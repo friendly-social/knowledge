@@ -1,9 +1,33 @@
 # Changelog
 
-Current version: `2026.1.3`
+Current version: `2026.4.1`
 
 See [news](../news/README.md#Naming) for the first two numbers. Third number
 is a patch version.
+
+## 2026.4.1: Rich Text
+
+This update broke many things and here is a complete list of broken stuff you need to watch out for.
+
+Instead of `text: string` for commumity posts we now use `Rich { markdown: string; entities: RichEntity[] }`.
+
+We embed custom entities in markdown using 2 possible syntaxes:
+
+- `![](friendly://entity?id=X)`
+- `<friendly.entity id="X"></friendly.entity>`
+
+Each has it's own markdown quirks.
+
+This means that post-related endpoints were broken unfortunately. Specifically:
+
+- `POST /community/`
+- `POST /community/{id}/edit`
+- `GET /community/details`
+- `GET /community/list`
+
+For the current implementations of these endpoints resort to [this](https://git.getfriend.ly/kotlin-sdk/commit/?id=51d1ade56ae6bc36a5144e013d1459a76acd3b3e) Kotlin SDK commit. If you use clunkers, it's gonna be enough for them. If you don't feel free to reach me personally and I will be glad to help!
+
+For @demndevel, you can specifically check how `communityExample.kt` looks like now, it has both new usecase with Rich, and old usecases adapted to the new types.
 
 ## 2026.1.3: Persist friend token
 
