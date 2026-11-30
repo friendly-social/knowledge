@@ -24,7 +24,7 @@ declared when they were donated.
 
 ## Wallet
 
-Balance: `100 USD`
+Balance: `15 USDT`
 
 The same private phrase gives different addresses on different chains.
 
@@ -39,9 +39,12 @@ Please **only send** BTC, native coin or USDT to these addresses.
 
 Currently wallet is solely owned by @y9san9, multisig in the future.
 
-## History
+## Donations
 
-- @atennop - $100 - Dec 1 - [tonviewer](https://tonviewer.com/transaction/2a64d412c0f4ed304e325436897f93aacdcaed37cecc3f5535403737483e4479)
-- @y9san9 - $200 - Before this crypto wallet was created
+- @atennop - `100 USDT` - Dec 1 - [tonviewer](https://tonviewer.com/transaction/2a64d412c0f4ed304e325436897f93aacdcaed37cecc3f5535403737483e4479)
+- @y9san9 - `200 USDT` - Before this crypto wallet was created
 - _and... maybe you?_
 
+## Spendings
+
+- Senko Digital (Virtual Server) - `85 USDT` - Dec 1 - [tonviewer](https://tonviewer.com/transaction/3c9c071e7b534315d4733ab8ef702675bb017486799ecb689e97129b9d40747d)
