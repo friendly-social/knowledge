@@ -16,6 +16,12 @@ in the future we will!). Our yearly expenses are:
 You can check current balance of the project in the next section and decide
 whether you want to hep us a little or not.
 
+**Immutability Policy:** if you donate money, they are **guaranteed** to be
+spent on the things listed above. Once we want to expand our expenditure area
+(if we start paying developers at some point), wallet addresses will be rotated.
+Previously collected funds will remain exclusively allocated to the expenses
+declared when they were donated.
+
 ## Wallet
 
 Balance: `0 USD` (costs are backed from the personal finances of @y9san9)
