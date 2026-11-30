@@ -13,6 +13,7 @@ Issues are not used, any decisions are stored in a separate `fed` directory as p
 ## Abstract
 
 - [Project Idea](IDEA.md)
+- [Donations](DONATE.md)
 - [Phases until 2027](PHASES.md)
 - [Quarter News](news/README.md)
 - [Git Workflow](GIT.md)

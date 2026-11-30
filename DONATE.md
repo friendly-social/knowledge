@@ -1,0 +1,40 @@
+# Donations
+
+Temporal open-funding solution before we build our own. I couldn't find any
+mature, simple and free software to log crypto donations, so for now this is
+achieved via simple markdown log of incoming transactions and outgoing
+transactions.
+
+## What are money spent on?
+
+Currently we don't take any money on personal expenses of developers (hopefully
+in the future we will!). Our yearly expenses are:
+
+- **Domain name:** 75 USD / year
+- **Virtual Server:** 75 USD / year
+
+You can check current balance of the project in the next section and decide
+whether you want to hep us a little or not.
+
+## Wallet
+
+Balance: `0 USD` (costs are backed from the personal finances of @y9san9)
+
+The same private phrase gives different addresses on different chains.
+
+- TON: `UQBsTOCUbsNdhlHo5tUTQLbydtGcrVisxfunKnkpp77v0viP`
+- TRON: `TDayqGyWTgLK9HYmkpyzD4YJR1Y2VvY1VV`
+- EVM: `0x8705eb86c9ffCbB10aE86EA6b0745F6147183f80`
+- Bitcoin: `bc1q0sv0dp5chuufta28jd8rpymzz4tn32n3g55yz7`
+
+Please **only send** BTC, native coin or USDT to these addresses.
+
+**Include your nickname** in the message, so it will be listed here as well!
+
+Currently wallet is solely owned by @y9san9, multisig in the future.
+
+## History
+
+- @y9san9 - $200 - Before this crypto wallet was created
+- _and... maybe you?_
+
