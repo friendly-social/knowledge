@@ -24,7 +24,7 @@ declared when they were donated.
 
 ## Wallet
 
-Balance: `0 USD` (costs are backed from the personal finances of @y9san9)
+Balance: `100 USD`
 
 The same private phrase gives different addresses on different chains.
 
@@ -41,6 +41,7 @@ Currently wallet is solely owned by @y9san9, multisig in the future.
 
 ## History
 
+- @atennop - $100 - Dec 1 - [tonviewer](https://tonviewer.com/transaction/2a64d412c0f4ed304e325436897f93aacdcaed37cecc3f5535403737483e4479)
 - @y9san9 - $200 - Before this crypto wallet was created
 - _and... maybe you?_
 
