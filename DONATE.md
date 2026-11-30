@@ -10,8 +10,8 @@ transactions.
 Currently we don't take any money on personal expenses of developers (hopefully
 in the future we will!). Our yearly expenses are:
 
-- **Domain name:** 75 USD / year
-- **Virtual Server:** 75 USD / year
+- **Domain name:** 85 USD / year
+- **Virtual Server:** 85 USD / year
 
 You can check current balance of the project in the next section and decide
 whether you want to hep us a little or not.
