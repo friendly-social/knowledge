@@ -41,7 +41,7 @@ Currently wallet is solely owned by @y9san9, multisig in the future.
 
 ## Donations
 
-- Anon - `0.000849 BTC` - Dec 1 - [mempool.space](https://mempool.space/tx/58fd3df78d0f6ef06dedd2010c50ae69f0c094d4a4ec85cdbf6687c95a04489a)
+- @costel - `0.000849 BTC` - Dec 1 - [mempool.space](https://mempool.space/tx/58fd3df78d0f6ef06dedd2010c50ae69f0c094d4a4ec85cdbf6687c95a04489a)
 - @atennop - `100 USDT` - Dec 1 - [tonviewer](https://tonviewer.com/transaction/2a64d412c0f4ed304e325436897f93aacdcaed37cecc3f5535403737483e4479)
 - @y9san9 - `200 USDT` - Before this crypto wallet was created
 - _and... maybe you?_
