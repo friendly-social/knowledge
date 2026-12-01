@@ -14,7 +14,7 @@ in the future we will!). Our yearly expenses are:
 - **Virtual Server:** `55 USD / year` (paid until 2028 June 28)
 - **S3:**
     - Floating price for an actual usage
-    - Up to a `180 USD / year` for 1 Tb of storage
+    - Up to a `180 USD / year` for 1 TB of storage
     - **Not applied yet** (we are still on a free tier)
 
 You can check current balance of the project in the next section and decide
