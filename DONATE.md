@@ -42,7 +42,7 @@ The same private phrase gives different addresses on different chains.
     - OKX
     - Avalanche
     - Polygon
-    - ... and any other Ethereum-compatible network
+    - ... and any other Ethereum-compatible chain
 
 Please **only send** BTC, native coin or USDT to these addresses.
 
