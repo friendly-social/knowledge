@@ -32,10 +32,17 @@ Balance: `15 USDT`, `0.000849 BTC`
 
 The same private phrase gives different addresses on different chains.
 
-- TON: `UQBsTOCUbsNdhlHo5tUTQLbydtGcrVisxfunKnkpp77v0viP`
-- TRON: `TDayqGyWTgLK9HYmkpyzD4YJR1Y2VvY1VV`
-- EVM: `0x8705eb86c9ffCbB10aE86EA6b0745F6147183f80`
 - Bitcoin: `bc1q0sv0dp5chuufta28jd8rpymzz4tn32n3g55yz7`
+- TRON: `TDayqGyWTgLK9HYmkpyzD4YJR1Y2VvY1VV`
+- TON: `UQBsTOCUbsNdhlHo5tUTQLbydtGcrVisxfunKnkpp77v0viP`
+- Solana: `BWqC4yVumQwhPDrHE1vDXowux9J72F5MzKJz64N8qypG`
+- EVM: `0x8705eb86c9ffCbB10aE86EA6b0745F6147183f80`
+    - Ethereum
+    - Binance Smart Chain
+    - OKX
+    - Avalanche
+    - Polygon
+    - ... and any other Ethereum-compatible network
 
 Please **only send** BTC, native coin or USDT to these addresses.
 
