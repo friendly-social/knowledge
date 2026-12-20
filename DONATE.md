@@ -52,6 +52,7 @@ Currently wallet is solely owned by @y9san9, multisig in the future.
 
 ## Donations
 
+- @greg - `0.00129 BTC` - Dec 20 - [mempool.space](https://mempool.space/tx/b83e6f4684bbad89cbacbc1f684d8faae03578fbeb535e9feaeb33d049d477c5)
 - @costel - `0.000849 BTC` - Dec 1 - [mempool.space](https://mempool.space/tx/58fd3df78d0f6ef06dedd2010c50ae69f0c094d4a4ec85cdbf6687c95a04489a)
 - @atennop - `100 USDT` - Dec 1 - [tonviewer](https://tonviewer.com/transaction/2a64d412c0f4ed304e325436897f93aacdcaed37cecc3f5535403737483e4479)
 - @y9san9 - `300 USDT` - Before this crypto wallet was created
@@ -59,4 +60,5 @@ Currently wallet is solely owned by @y9san9, multisig in the future.
 
 ## Spendings
 
+- Register.ly (getfriend.ly) - `0.00165508 BTC` - Dec 20 - [mempool.space](https://mempool.space/tx/7097012cb3c8273cce452709ddf87176c174596929fd566c888ca4abe1c2e672)
 - Senko Digital (Virtual Server) - `85 USDT` - Dec 1 - [tonviewer](https://tonviewer.com/transaction/3c9c071e7b534315d4733ab8ef702675bb017486799ecb689e97129b9d40747d)
