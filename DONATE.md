@@ -10,7 +10,7 @@ transactions.
 Currently we don't take any money on personal expenses of developers (hopefully
 in the future we will!). Our yearly expenses are:
 
-- **Domain name:** `75 USD / year` (needs to be paid **now**)
+- **Domain name:** `75 USD / year` (paid until 2028 Jan 25)
 - **Virtual Server:** `55 USD / year` (paid until 2028 June 28)
 - **S3:**
     - Floating price for an actual usage
